@@ -1,0 +1,4 @@
+/servers/
+/workshop/
+__pycache__/
+.env
